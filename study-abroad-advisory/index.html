@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Abroad Advisory — Find Work That Fits Who You Are</title>
+  <meta name="description" content="Study Abroad Advisory matches your personality, skills and real labor-market data to career paths worth pursuing — then builds the roadmap to get you there.">
+  <meta name="keywords" content="career assessment, career match, skills gap analysis, career roadmap, career clarity platform">
+  <meta name="author" content="Study Abroad Advisory">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Study Abroad Advisory — Find Work That Fits Who You Are">
+  <meta property="og:description" content="A data-backed career clarity platform: match, plan, and track your path forward.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon (replace with your own at assets/img/favicon.png) -->
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+  <!-- Google Fonts: Poppins (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Remix Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       HEADER / NAVIGATION
+  ========================================================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+      <div class="container">
+
+        <a class="navbar-brand brand" href="#home" aria-label="Study Abroad Advisory home">
+          <!-- Replace with your own logo file at assets/img/logo.png -->
+          <img src="assets/img/logo.png" alt="Study Abroad Advisory logo" class="brand-logo">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation">
+          <i class="ri-menu-3-line"></i>
+        </button>
+
+        <div class="collapse navbar-collapse d-none d-lg-flex justify-content-center">
+          <ul class="navbar-nav main-nav" id="mainNav">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#how-it-works">How It Works</a></li>
+            <li class="nav-item"><a class="nav-link" href="#solutions">Solutions</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="header-actions d-none d-lg-flex">
+          <a href="#contact" class="btn btn-outline-brand">Log In</a>
+          <a href="assessment.html" class="btn btn-primary-brand btn-ripple">Start Free Assessment</a>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Offcanvas Menu -->
+  <div class="offcanvas offcanvas-end mobile-offcanvas" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header">
+      <img src="assets/img/logo.png" alt="Study Abroad Advisory logo" class="brand-logo brand-logo-mobile" id="mobileMenuLabel">
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#home" data-bs-dismiss="offcanvas">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#features" data-bs-dismiss="offcanvas">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#how-it-works" data-bs-dismiss="offcanvas">How It Works</a></li>
+        <li class="nav-item"><a class="nav-link" href="#solutions" data-bs-dismiss="offcanvas">Solutions</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq" data-bs-dismiss="offcanvas">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact" data-bs-dismiss="offcanvas">Contact</a></li>
+      </ul>
+      <div class="offcanvas-actions">
+        <a href="#contact" class="btn btn-outline-brand w-100">Log In</a>
+        <a href="assessment.html" class="btn btn-primary-brand w-100">Start Free Assessment</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+
+  <!-- =========================================================
+       HERO
+  ========================================================== -->
+  <section class="hero" id="home">
+    <div class="hero-blob hero-blob-a" aria-hidden="true"></div>
+    <div class="hero-blob hero-blob-b" aria-hidden="true"></div>
+    <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="row align-items-center gy-5">
+
+        <div class="col-lg-6 hero-copy" data-aos="fade-right" data-aos-duration="800">
+          <p class="eyebrow"><i class="ri-compass-3-line" aria-hidden="true"></i> Career Clarity Platform</p>
+          <h1 class="hero-title">
+            Find work that
+            <span class="typed-wrap">actually <span id="typedHero"></span></span>
+          </h1>
+          <p class="hero-subtitle">
+            Study Abroad Advisory reads your personality, skills and interests against real labor-market
+            data — then hands you a short list of careers worth pursuing and a roadmap to get there.
+          </p>
+
+          <div class="hero-cta">
+            <a href="assessment.html" class="btn btn-primary-brand btn-lg btn-ripple">
+              Start Your Free Assessment <i class="ri-arrow-right-line"></i>
+            </a>
+            <a href="#how-it-works" class="btn btn-ghost-brand btn-lg">
+              <i class="ri-play-circle-line"></i> See How It Works
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="hero-rating">
+              <span class="stars" aria-hidden="true">
+                <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-half-fill"></i>
+              </span>
+              <span class="rating-text"><strong>4.9/5</strong> from 12,400+ assessments</span>
+            </div>
+            <p class="hero-trust-note">No credit card required · Results in 20 minutes</p>
+          </div>
+        </div>
+
+        <div class="col-lg-6 hero-visual" data-aos="fade-left" data-aos-duration="900">
+          <div class="hero-mockup" id="heroMockup">
+
+            <div class="mockup-frame">
+              <!-- Replace with your own product screenshot at assets/img/dashboard-main.jpg -->
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
+                   class="img-fluid mockup-image" alt="Study Abroad Advisory career match dashboard showing role recommendations" loading="lazy">
+
+              <div class="floating-card card-match" data-tilt data-tilt-max="8">
+                <div class="match-ring">
+                  <svg viewBox="0 0 80 80" width="56" height="56">
+                    <circle cx="40" cy="40" r="34" class="ring-track"/>
+                    <circle cx="40" cy="40" r="34" class="ring-fill" id="matchRing"/>
+                  </svg>
+                  <span class="match-value">94%</span>
+                </div>
+                <div class="match-copy">
+                  <p class="match-title">Product Designer</p>
+                  <p class="match-sub">Strong match</p>
+                </div>
+              </div>
+
+              <div class="floating-card card-salary animate__animated animate__fadeInUp" data-tilt data-tilt-max="8">
+                <i class="ri-line-chart-line" aria-hidden="true"></i>
+                <div>
+                  <p class="fc-title">Median Salary</p>
+                  <p class="fc-value">$98,200</p>
+                </div>
+              </div>
+
+              <div class="floating-card card-notice animate__animated animate__fadeInLeft" data-tilt data-tilt-max="8">
+                <i class="ri-checkbox-circle-fill" aria-hidden="true"></i>
+                <p>Roadmap updated for <strong>UX Research</strong></p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <a href="#trusted" class="scroll-indicator" aria-label="Scroll to explore">
+        <span></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       TRUSTED COMPANIES
+  ========================================================== -->
+  <section class="trusted-section" id="trusted">
+    <div class="container">
+      <p class="trusted-label" data-aos="fade-up">Career teams at these organizations run on Study Abroad Advisory data</p>
+    </div>
+    <div class="logo-marquee" role="list" aria-label="Trusted organizations">
+      <div class="logo-track">
+        <!-- Replace each icon/name pair with client logos in assets/img/logos/ -->
+        <span class="logo-item" role="listitem"><i class="ri-building-4-line"></i> Northfield University</span>
+        <span class="logo-item" role="listitem"><i class="ri-government-line"></i> Meridian Workforce Board</span>
+        <span class="logo-item" role="listitem"><i class="ri-community-line"></i> Harbor College Network</span>
+        <span class="logo-item" role="listitem"><i class="ri-briefcase-4-line"></i> Alderbrook Staffing</span>
+        <span class="logo-item" role="listitem"><i class="ri-graduation-cap-line"></i> Ridgeway Academy</span>
+        <span class="logo-item" role="listitem"><i class="ri-team-line"></i> Fernway Talent Group</span>
+        <!-- duplicate set for seamless loop -->
+        <span class="logo-item" role="listitem"><i class="ri-building-4-line"></i> Northfield University</span>
+        <span class="logo-item" role="listitem"><i class="ri-government-line"></i> Meridian Workforce Board</span>
+        <span class="logo-item" role="listitem"><i class="ri-community-line"></i> Harbor College Network</span>
+        <span class="logo-item" role="listitem"><i class="ri-briefcase-4-line"></i> Alderbrook Staffing</span>
+        <span class="logo-item" role="listitem"><i class="ri-graduation-cap-line"></i> Ridgeway Academy</span>
+        <span class="logo-item" role="listitem"><i class="ri-team-line"></i> Fernway Talent Group</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FEATURES
+  ========================================================== -->
+  <section class="features-section section-pad" id="features">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow eyebrow-center">What's inside</p>
+        <h2 class="section-title">Everything a career decision actually needs</h2>
+        <p class="section-subtitle">Not another quiz. A full toolkit for figuring out where you fit — and proving it.</p>
+      </div>
+
+      <div class="row g-4">
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="feature-card feature-card-a" data-tilt data-tilt-max="6" data-tilt-glare data-tilt-max-glare="0.15">
+            <div class="feature-icon"><i class="ri-radar-line"></i></div>
+            <h3>Career Match Engine</h3>
+            <p>We score your personality, values and skills against 900+ real occupations, not a generic top-3 list.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-card feature-card-b" data-tilt data-tilt-max="6">
+            <div class="feature-icon"><i class="ri-git-branch-line"></i></div>
+            <h3>Skills Gap Analysis</h3>
+            <p>See exactly which skills separate you from a target role, ranked by how much each one moves your match score.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-card feature-card-c" data-tilt data-tilt-max="6">
+            <div class="feature-icon"><i class="ri-line-chart-line"></i></div>
+            <h3>Real Salary &amp; Market Data</h3>
+            <p>Pay ranges, demand trends and regional openings pulled from labor-market datasets, refreshed monthly.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="feature-card feature-card-d" data-tilt data-tilt-max="6">
+            <div class="feature-icon"><i class="ri-road-map-line"></i></div>
+            <h3>Guided Learning Paths</h3>
+            <p>A sequenced plan of courses, certifications and projects, adjusted as your assessment results evolve.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-card feature-card-e" data-tilt data-tilt-max="6">
+            <div class="feature-icon"><i class="ri-user-voice-line"></i></div>
+            <h3>Mentor Sessions</h3>
+            <p>Book time with professionals already working in your matched fields — vetted, rated, and booked in-app.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-card feature-card-f" data-tilt data-tilt-max="6">
+            <div class="feature-icon"><i class="ri-dashboard-3-line"></i></div>
+            <h3>Progress Dashboard</h3>
+            <p>One view of your match scores, skill progress and roadmap milestones, updated as you complete each step.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STATISTICS
+  ========================================================== -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="0">
+          <div class="stat-card">
+            <p class="stat-number"><span class="counter" data-target="1200000" data-suffix="+">0</span></p>
+            <p class="stat-label">People matched</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+          <div class="stat-card">
+            <p class="stat-number"><span class="counter" data-target="34" data-suffix="+">0</span></p>
+            <p class="stat-label">Countries served</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+          <div class="stat-card">
+            <p class="stat-number"><span class="counter" data-target="98" data-suffix="%">0</span></p>
+            <p class="stat-label">Say results matched reality</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+          <div class="stat-card">
+            <p class="stat-number"><span class="counter" data-target="4.9" data-decimals="1" data-suffix="★">0</span></p>
+            <p class="stat-label">Average rating</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       HOW IT WORKS
+  ========================================================== -->
+  <section class="how-section section-pad" id="how-it-works">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow eyebrow-center">The process</p>
+        <h2 class="section-title">From uncertain to enrolled in four steps</h2>
+        <p class="section-subtitle">Each step feeds the next — your roadmap only gets built once we know what you're aiming at.</p>
+      </div>
+
+      <div class="process-track" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="process-step">
+          <div class="process-icon"><i class="ri-quill-pen-line"></i><span class="process-num">01</span></div>
+          <h3>Take the assessment</h3>
+          <p>20 minutes across personality, values, interests and current skills. No right answers.</p>
+        </div>
+
+        <div class="process-connector" aria-hidden="true"></div>
+
+        <div class="process-step">
+          <div class="process-icon"><i class="ri-radar-2-line"></i><span class="process-num">02</span></div>
+          <h3>Get matched career paths</h3>
+          <p>A ranked shortlist of roles, each with a match score and the reasoning behind it.</p>
+        </div>
+
+        <div class="process-connector" aria-hidden="true"></div>
+
+        <div class="process-step">
+          <div class="process-icon"><i class="ri-route-line"></i><span class="process-num">03</span></div>
+          <h3>Build your roadmap</h3>
+          <p>Pick a target path and get a sequenced plan of skills, courses and milestones.</p>
+        </div>
+
+        <div class="process-connector" aria-hidden="true"></div>
+
+        <div class="process-step">
+          <div class="process-icon"><i class="ri-line-chart-line"></i><span class="process-num">04</span></div>
+          <h3>Track your progress</h3>
+          <p>Check off milestones, retake assessments, and watch your match score climb.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       PRODUCT SHOWCASE
+  ========================================================== -->
+  <section class="showcase-section section-pad" id="solutions">
+    <div class="container">
+
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow eyebrow-center">Inside the product</p>
+        <h2 class="section-title">Built for the decisions that actually matter</h2>
+      </div>
+
+      <!-- Showcase block 1 -->
+      <div class="showcase-block">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="showcase-media">
+              <div class="showcase-blob" aria-hidden="true"></div>
+              <!-- Replace with your own screenshot at assets/img/showcase-match.jpg -->
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+                   class="img-fluid showcase-image" alt="Career match dashboard showing ranked role recommendations" loading="lazy">
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <p class="eyebrow">Career Match Dashboard</p>
+            <h3 class="showcase-title">See exactly why a role was recommended</h3>
+            <p class="showcase-text">Every match comes with its reasoning attached — which traits, skills and values pushed a role up or down your list.</p>
+            <ul class="showcase-list">
+              <li><i class="ri-check-line"></i> Match score broken down by category</li>
+              <li><i class="ri-check-line"></i> Compare up to 5 roles side by side</li>
+              <li><i class="ri-check-line"></i> Save and revisit shortlists anytime</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-brand">Explore the Dashboard <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Showcase block 2 (reversed) -->
+      <div class="showcase-block">
+        <div class="row align-items-center gy-4 flex-lg-row-reverse">
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="showcase-media">
+              <div class="showcase-blob showcase-blob-alt" aria-hidden="true"></div>
+              <!-- Replace with your own screenshot at assets/img/showcase-roadmap.jpg -->
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
+                   class="img-fluid showcase-image" alt="Skill roadmap builder with sequenced milestones" loading="lazy">
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-right">
+            <p class="eyebrow">Skill Roadmap Builder</p>
+            <h3 class="showcase-title">A plan that adjusts as you actually progress</h3>
+            <p class="showcase-text">Pick a target role and Study Abroad Advisory sequences the courses, certifications and projects that close your specific gap — not a generic curriculum.</p>
+            <ul class="showcase-list">
+              <li><i class="ri-check-line"></i> Milestones reordered as priorities shift</li>
+              <li><i class="ri-check-line"></i> Course and certification recommendations</li>
+              <li><i class="ri-check-line"></i> Estimated time-to-ready for each path</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-brand">See a Sample Roadmap <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Showcase block 3 -->
+      <div class="showcase-block">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="showcase-media">
+              <div class="showcase-blob" aria-hidden="true"></div>
+              <!-- Replace with your own screenshot at assets/img/showcase-market.jpg -->
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80"
+                   class="img-fluid showcase-image" alt="Market insights explorer showing regional salary and demand data" loading="lazy">
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <p class="eyebrow">Market Insights Explorer</p>
+            <h3 class="showcase-title">Check whether a path pays off, before you commit</h3>
+            <p class="showcase-text">Filter salary bands, hiring demand and growth projections by region so your decision holds up outside the assessment.</p>
+            <ul class="showcase-list">
+              <li><i class="ri-check-line"></i> Regional pay bands, refreshed monthly</li>
+              <li><i class="ri-check-line"></i> Five-year demand projections</li>
+              <li><i class="ri-check-line"></i> Local job posting counts by role</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-brand">Explore Market Data <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       WHY CHOOSE US
+  ========================================================== -->
+  <section class="why-section section-pad">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow eyebrow-center">Why Study Abroad Advisory</p>
+        <h2 class="section-title">What actually makes the results trustworthy</h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card why-card-tall" data-aos="fade-up">
+          <div class="why-icon"><i class="ri-shield-check-line"></i></div>
+          <h3>Data-backed, not vibes-based</h3>
+          <p>Every match score is traceable to assessment inputs and labor-market data — never a black-box guess.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="why-icon"><i class="ri-user-star-line"></i></div>
+          <h3>Human review, always available</h3>
+          <p>Match results come with the option to book a session with a career professional to sanity-check them.</p>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="why-icon"><i class="ri-refresh-line"></i></div>
+          <h3>Continuously updated data</h3>
+          <p>Salary and demand figures refresh monthly, so your roadmap doesn't go stale.</p>
+        </div>
+        <div class="why-card why-card-tall" data-aos="fade-up" data-aos-delay="200">
+          <div class="why-icon"><i class="ri-lock-2-line"></i></div>
+          <h3>Privacy-first by design</h3>
+          <p>Your assessment answers are yours. Nothing is sold, and you can export or delete your data at any time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========================================================
+       FAQ
+  ========================================================== -->
+  <section class="faq-section section-pad" id="faq">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-5" data-aos="fade-right">
+          <p class="eyebrow">FAQ</p>
+          <h2 class="section-title">Questions worth asking before you commit</h2>
+          <p class="section-subtitle">Can't find your answer? <a href="#contact">Reach out</a> — a real person replies within a day.</p>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="accordion faq-accordion" id="faqAccordion">
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                  How accurate is the career match, really?
+                </button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">98% of users report their top matches reflected work they'd genuinely consider. Scores are built from validated personality and interest models cross-referenced against real occupational data, not a marketing quiz.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                  Is my assessment data private?
+                </button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">Yes. Your answers are never sold or shared with employers without explicit consent, and you can export or permanently delete your data from account settings at any time.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                  How long does the whole process take?
+                </button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">The core assessment takes about 20 minutes. Reviewing your matches and drafting a roadmap usually takes another 15–30 minutes, though most people revisit it over a few sessions.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                  Does this replace a career counselor?
+                </button>
+              </h3>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">No — it's built to make that conversation better. Professional plans include mentor sessions with real career counselors who use your match data as a starting point rather than a blank page.</div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                  Can I retake the assessment later?
+                </button>
+              </h3>
+              <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body">Yes, as often as you like on Professional and Enterprise plans. Many users retake it after finishing a roadmap milestone to see how their match scores shift.</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CALL TO ACTION
+  ========================================================== -->
+  <section class="cta-section">
+    <div class="cta-blob cta-blob-a" aria-hidden="true"></div>
+    <div class="cta-blob cta-blob-b" aria-hidden="true"></div>
+    <div class="container">
+      <div class="cta-inner" data-aos="zoom-in">
+        <h2>Your next career move starts with knowing yourself.</h2>
+        <p>Twenty minutes today could save you years of pointing in the wrong direction.</p>
+        <a href="assessment.html" class="btn btn-cta-white btn-lg btn-ripple">Start Your Free Assessment <i class="ri-arrow-right-line"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CONTACT
+  ========================================================== -->
+  <section class="contact-section section-pad" id="contact">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="eyebrow eyebrow-center">Contact</p>
+        <h2 class="section-title">Talk to the team behind the data</h2>
+      </div>
+
+      <div class="row g-5">
+
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="contact-info">
+            <div class="contact-info-item">
+              <i class="ri-map-pin-2-line"></i>
+              <div>
+                <p class="ci-label">Address</p>
+                <p class="ci-value">148 Union Wharf, Suite 4, Portland, ME 04101</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="ri-mail-line"></i>
+              <div>
+                <p class="ci-label">Email</p>
+                <p class="ci-value">hello@pathwise.example</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <i class="ri-phone-line"></i>
+              <div>
+                <p class="ci-label">Phone</p>
+                <p class="ci-value">+1 (207) 555-0148</p>
+              </div>
+            </div>
+            <div class="contact-social">
+              <a href="#" aria-label="Study Abroad Advisory on LinkedIn"><i class="ri-linkedin-fill"></i></a>
+              <a href="#" aria-label="Study Abroad Advisory on X"><i class="ri-twitter-x-fill"></i></a>
+              <a href="#" aria-label="Study Abroad Advisory on Instagram"><i class="ri-instagram-line"></i></a>
+              <a href="#" aria-label="Study Abroad Advisory on YouTube"><i class="ri-youtube-fill"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7" data-aos="fade-left">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="cf-name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="cf-name" name="name" required minlength="2">
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="cf-email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="cf-email" name="email" required>
+                <div class="invalid-feedback">Please enter a valid email.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="cf-phone" class="form-label">Phone <span class="optional-tag">(optional)</span></label>
+                <input type="tel" class="form-control" id="cf-phone" name="phone">
+              </div>
+              <div class="col-md-6">
+                <label for="cf-subject" class="form-label">Subject</label>
+                <input type="text" class="form-control" id="cf-subject" name="subject" required>
+                <div class="invalid-feedback">Please enter a subject.</div>
+              </div>
+              <div class="col-12">
+                <label for="cf-message" class="form-label">Message</label>
+                <textarea class="form-control" id="cf-message" name="message" rows="5" required minlength="10"></textarea>
+                <div class="invalid-feedback">Please enter a message (at least 10 characters).</div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary-brand btn-lg btn-ripple">Send Message <i class="ri-send-plane-line"></i></button>
+              </div>
+            </div>
+          </form>
+          <div class="form-success animate__animated" id="formSuccess" role="status" aria-live="polite">
+            <i class="ri-checkbox-circle-fill"></i>
+            <div>
+              <p class="fs-title">Message sent</p>
+              <p class="fs-text">Thanks for reaching out — we reply within one business day.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <a class="brand footer-brand-logo-chip" href="#home">
+            <img src="assets/img/logo.png" alt="Study Abroad Advisory logo" class="brand-logo">
+          </a>
+          <p>Straight-talking guidance for students planning to study abroad — matched to real programs, costs and outcomes.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Study Abroad Advisory on LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <a href="#" aria-label="Study Abroad Advisory on X"><i class="ri-twitter-x-fill"></i></a>
+            <a href="#" aria-label="Study Abroad Advisory on Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="Study Abroad Advisory on YouTube"><i class="ri-youtube-fill"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#solutions">Solutions</a></li>
+            <li><a href="#contact">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#faq">Success Stories</a></li>
+            <li><a href="#">Market Data Guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#faq">Help Center</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="#">Accessibility</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Data Processing</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h4>Stay in the loop</h4>
+          <p>Monthly market-data digest. No spam.</p>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label for="nl-email" class="visually-hidden">Email address</label>
+            <input type="email" id="nl-email" placeholder="you@example.com" required>
+            <button type="submit" aria-label="Subscribe"><i class="ri-send-plane-fill"></i></button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Study Abroad Advisory. All rights reserved.</p>
+        <p class="footer-tagline">Find work that fits who you are.</p>
+      </div>
+    </div>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="ri-arrow-up-line"></i>
+    </button>
+  </footer>
+
+  <!-- =========================================================
+       VENDOR SCRIPTS
+  ========================================================== -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/countup.js@2.8.0/dist/countUp.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+
+  <!-- Custom Script -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

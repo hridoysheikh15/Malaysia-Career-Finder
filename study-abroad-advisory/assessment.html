@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career &amp; Study Path Assessment — Study Abroad Advisory</title>
+  <meta name="description" content="Take the free Study Abroad Advisory career assessment — a 30-question RIASEC-based test matching your personality to real careers and study fields.">
+  <meta name="keywords" content="career assessment, RIASEC test, personality quiz, study abroad assessment, career match quiz">
+  <meta name="author" content="Study Abroad Advisory">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Career & Study Path Assessment — Study Abroad Advisory">
+  <meta property="og:description" content="6 categories, 30 questions. One clear picture of where you fit.">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon (replace with your own at assets/img/favicon.png) -->
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+  <!-- Google Fonts: Poppins (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Remix Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+  <!-- Existing site design system (unchanged) -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <!-- Page-specific styles for the assessment experience -->
+  <link rel="stylesheet" href="assets/css/assessment.css">
+</head>
+<body class="assessment-body">
+
+  <!-- Scroll progress bar (page-scroll, shared behavior from main.js) -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       HEADER / NAVIGATION (same markup/classes as index.html;
+       in-page anchors point back to index.html sections)
+  ========================================================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+      <div class="container">
+
+        <a class="navbar-brand brand" href="index.html" aria-label="Study Abroad Advisory home">
+          <img src="assets/img/logo.png" alt="Study Abroad Advisory logo" class="brand-logo">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation">
+          <i class="ri-menu-3-line"></i>
+        </button>
+
+        <div class="collapse navbar-collapse d-none d-lg-flex justify-content-center">
+          <ul class="navbar-nav main-nav" id="mainNav">
+            <li class="nav-item"><a class="nav-link" href="index.html#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#how-it-works">How It Works</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#solutions">Solutions</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#faq">FAQ</a></li>
+            <li class="nav-item"><a class="nav-link active" href="assessment.html" aria-current="page">Assessment</a></li>
+          </ul>
+        </div>
+
+        <div class="header-actions d-none d-lg-flex">
+          <a href="index.html#contact" class="btn btn-outline-brand">Log In</a>
+          <a href="#assessmentApp" class="btn btn-primary-brand btn-ripple">Resume Assessment</a>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Offcanvas Menu -->
+  <div class="offcanvas offcanvas-end mobile-offcanvas" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+    <div class="offcanvas-header">
+      <img src="assets/img/logo.png" alt="Study Abroad Advisory logo" class="brand-logo brand-logo-mobile" id="mobileMenuLabel">
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html#home" data-bs-dismiss="offcanvas">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#features" data-bs-dismiss="offcanvas">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#how-it-works" data-bs-dismiss="offcanvas">How It Works</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#solutions" data-bs-dismiss="offcanvas">Solutions</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#faq" data-bs-dismiss="offcanvas">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link active" href="assessment.html" aria-current="page" data-bs-dismiss="offcanvas">Assessment</a></li>
+      </ul>
+      <div class="offcanvas-actions">
+        <a href="index.html#contact" class="btn btn-outline-brand w-100">Log In</a>
+        <a href="#assessmentApp" class="btn btn-primary-brand w-100" data-bs-dismiss="offcanvas">Resume Assessment</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+
+    <!-- =========================================================
+         PAGE INTRO BANNER
+    ========================================================== -->
+    <section class="assessment-hero">
+      <div class="assessment-hero-blob assessment-hero-blob-a" aria-hidden="true"></div>
+      <div class="assessment-hero-blob assessment-hero-blob-b" aria-hidden="true"></div>
+      <div class="container">
+        <div class="assessment-hero-inner" data-aos="fade-up">
+          <p class="eyebrow eyebrow-center"><i class="ri-compass-3-line" aria-hidden="true"></i> Free Assessment</p>
+          <h1 class="assessment-hero-title">Six categories. One clear picture of where you fit.</h1>
+          <p class="assessment-hero-subtitle">Answer honestly — there are no right answers, only the ones that sound like you. Scale: 5 = Strongly Agree, 4 = Agree, 3 = Neutral, 2 = Disagree, 1 = Strongly Disagree.</p>
+          <ul class="assessment-hero-meta">
+            <li><i class="ri-stack-line"></i> 6 categories</li>
+            <li><i class="ri-question-answer-line"></i> 30 questions</li>
+            <li><i class="ri-time-line"></i> ~8 minutes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         STICKY PROGRESS STRIP
+    ========================================================== -->
+    <div class="assessment-progress-strip" id="progressStrip">
+      <div class="container">
+        <div class="progress-strip-inner">
+
+          <button class="btn btn-outline-brand btn-sm d-lg-none categories-toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#categoryOffcanvas" aria-controls="categoryOffcanvas">
+            <i class="ri-list-check-2"></i> Categories
+          </button>
+
+          <div class="progress-strip-meta">
+            <span class="strip-badge" id="categoryStepLabel">Category 1 of 6</span>
+            <span class="strip-divider" aria-hidden="true">•</span>
+            <span class="strip-badge" id="questionStepLabel">Question 1 of 5</span>
+            <span class="strip-divider d-none d-sm-inline" aria-hidden="true">•</span>
+            <span class="strip-badge d-none d-sm-inline" id="overallStepLabel">Overall 1 of 30</span>
+          </div>
+
+          <div class="progress-strip-bar">
+            <div class="strip-track" role="progressbar" aria-label="Overall assessment progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="stripProgressTrack">
+              <div class="strip-fill" id="stripProgressFill"></div>
+            </div>
+            <span class="strip-percent" id="stripProgressPercent">0%</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         ASSESSMENT APP (SIDEBAR + QUESTION PANEL)
+    ========================================================== -->
+    <section class="assessment-app section-pad" id="assessmentApp">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+
+          <!-- ---------------- SIDEBAR (offcanvas below lg, static from lg up) ---------------- -->
+          <div class="col-lg-4 col-xl-3">
+            <div class="offcanvas offcanvas-lg offcanvas-start assessment-sidebar" tabindex="-1" id="categoryOffcanvas" aria-labelledby="categoryOffcanvasLabel">
+
+              <div class="offcanvas-header">
+                <h2 class="offcanvas-title" id="categoryOffcanvasLabel">Categories</h2>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#categoryOffcanvas" aria-label="Close"></button>
+              </div>
+
+              <div class="offcanvas-body">
+
+                <div class="sidebar-progress-card">
+                  <div class="sidebar-ring">
+                    <svg viewBox="0 0 80 80" width="64" height="64" aria-hidden="true">
+                      <circle cx="40" cy="40" r="34" class="ring-track"></circle>
+                      <circle cx="40" cy="40" r="34" class="ring-fill" id="sidebarRing"></circle>
+                    </svg>
+                    <span class="sidebar-ring-value" id="sidebarRingValue">0%</span>
+                  </div>
+                  <div>
+                    <p class="sidebar-ring-title">Overall Progress</p>
+                    <p class="sidebar-ring-sub" id="sidebarRingSub">0 of 30 questions</p>
+                  </div>
+                </div>
+
+                <ul class="category-list" id="categoryList" role="list" aria-label="Assessment categories">
+                  <!-- Rendered dynamically by assessment.js from assessmentData -->
+                </ul>
+
+                <p class="sidebar-note"><i class="ri-information-line"></i> Completed categories stay unlocked so you can review or change an answer anytime before finishing.</p>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- ---------------- QUESTION PANEL ---------------- -->
+          <div class="col-lg-8 col-xl-9">
+
+            <!-- Loading transition overlay, shown briefly between categories -->
+            <div class="category-transition-overlay" id="transitionOverlay" aria-live="polite">
+              <div class="transition-spinner" aria-hidden="true"></div>
+              <p id="transitionText">Loading next category…</p>
+            </div>
+
+            <!-- Question card -->
+            <div class="question-card" id="questionCard" role="group" aria-labelledby="questionText">
+
+              <div class="question-card-head">
+                <span class="question-category-tag" id="questionCategoryTag">
+                  <i class="ri-user-smile-line" id="questionCategoryIcon"></i>
+                  <span id="questionCategoryName">Personality</span>
+                </span>
+                <span class="question-number-chip" id="questionNumberChip">Question 1 of 5</span>
+              </div>
+
+              <h2 class="question-text" id="questionText">Loading question…</h2>
+
+              <div class="answer-options" id="answerOptions" role="radiogroup" aria-labelledby="questionText">
+                <!-- Rendered dynamically by assessment.js -->
+              </div>
+
+              <div class="question-card-foot">
+                <button type="button" class="btn btn-outline-brand" id="prevBtn" disabled>
+                  <i class="ri-arrow-left-line"></i> Previous
+                </button>
+                <button type="button" class="btn btn-ghost-brand" id="skipBtn">
+                  Skip <i class="ri-arrow-right-line"></i>
+                </button>
+                <button type="button" class="btn btn-primary-brand btn-ripple" id="nextBtn" disabled>
+                  Next <i class="ri-arrow-right-line"></i>
+                </button>
+              </div>
+
+            </div>
+
+            <!-- Results panel (hidden until the assessment is finished) -->
+            <div class="results-panel d-none" id="resultsPanel">
+
+              <div class="results-head" data-aos="fade-up">
+                <p class="eyebrow"><i class="ri-medal-line"></i> Your Results</p>
+                <h2 class="results-title">Here's how your answers stack up</h2>
+                <p class="results-subtitle">A snapshot based on your responses — use it as a starting point, not the final word.</p>
+              </div>
+
+              <div class="results-summary" data-aos="fade-up" data-aos-delay="100">
+                <div class="results-ring">
+                  <svg viewBox="0 0 140 140" width="140" height="140" aria-hidden="true">
+                    <circle cx="70" cy="70" r="60" class="ring-track"></circle>
+                    <circle cx="70" cy="70" r="60" class="ring-fill" id="resultsRing"></circle>
+                  </svg>
+                  <div class="results-ring-center">
+                    <span class="results-ring-value" id="resultsRingValue">0%</span>
+                    <span class="results-ring-label">Overall Score</span>
+                  </div>
+                </div>
+
+                <div class="results-summary-stats">
+                  <p class="results-level" id="resultsLevel">Calculating…</p>
+                  <p class="results-level-desc" id="resultsLevelDesc"></p>
+                  <div class="results-stat-grid">
+                    <div class="results-stat">
+                      <p class="rs-value" id="rsScore">0</p>
+                      <p class="rs-label">Total Score</p>
+                    </div>
+                    <div class="results-stat">
+                      <p class="rs-value" id="rsMaxScore">0</p>
+                      <p class="rs-label">Max Score</p>
+                    </div>
+                    <div class="results-stat">
+                      <p class="rs-value" id="rsAnswered">0</p>
+                      <p class="rs-label">Answered</p>
+                    </div>
+                    <div class="results-stat">
+                      <p class="rs-value" id="rsCategories">0/6</p>
+                      <p class="rs-label">Categories</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="results-persona" data-aos="fade-up" data-aos-delay="120">
+                <p class="persona-eyebrow"><i class="ri-award-line"></i> Your Personality Type</p>
+                <h3 class="persona-type" id="resultsPersonaType">—</h3>
+                <p class="persona-desc" id="resultsPersonaDesc"></p>
+              </div>
+
+              <div class="results-breakdown" data-aos="fade-up" data-aos-delay="150">
+                <h3>Category breakdown</h3>
+                <div id="categoryBreakdown">
+                  <!-- Rendered dynamically by assessment.js -->
+                </div>
+              </div>
+
+              <div class="results-highlights" data-aos="fade-up" data-aos-delay="200">
+                <div class="highlight-card highlight-strength">
+                  <p class="highlight-title"><i class="ri-arrow-up-circle-line"></i> Strongest areas</p>
+                  <ul id="strengthList"></ul>
+                </div>
+                <div class="highlight-card highlight-growth">
+                  <p class="highlight-title"><i class="ri-focus-3-line"></i> Room to grow</p>
+                  <ul id="growthList"></ul>
+                </div>
+              </div>
+
+              <div class="results-recommendations" data-aos="fade-up" data-aos-delay="220">
+                <div class="recommendation-card">
+                  <p class="recommendation-title"><i class="ri-briefcase-4-line"></i> Suitable Careers</p>
+                  <div class="chip-list" id="resultsCareerList"></div>
+                </div>
+                <div class="recommendation-card">
+                  <p class="recommendation-title"><i class="ri-graduation-cap-line"></i> Recommended Study Fields</p>
+                  <div class="chip-list" id="resultsStudyFieldList"></div>
+                </div>
+              </div>
+
+              <div class="results-cta" data-aos="fade-up" data-aos-delay="260">
+                <div class="results-cta-head">
+                  <h3>Book a FREE Career Counselling Session</h3>
+                  <p>Get one-on-one guidance based on your results — no cost, no obligation.</p>
+                </div>
+                <form class="contact-form results-cta-form" id="careerCounsellingForm" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="cta-name" class="form-label">Full Name</label>
+                      <input type="text" class="form-control" id="cta-name" name="name" required>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="cta-email" class="form-label">Email Address</label>
+                      <input type="email" class="form-control" id="cta-email" name="email" required>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="cta-phone" class="form-label">Phone Number</label>
+                      <input type="tel" class="form-control" id="cta-phone" name="phone" required>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="cta-country" class="form-label">Country</label>
+                      <input type="text" class="form-control" id="cta-country" name="country" required>
+                    </div>
+                    <div class="col-12">
+                      <label for="cta-qualification" class="form-label">Highest Qualification</label>
+                      <select class="form-control" id="cta-qualification" name="qualification" required>
+                        <option value="" disabled selected>Select your highest qualification…</option>
+                        <option>SSC / O-Level</option>
+                        <option>HSC / A-Level</option>
+                        <option>Bachelor's Degree</option>
+                        <option>Master's Degree</option>
+                        <option>Other</option>
+                      </select>
+                    </div>
+                  </div>
+                  <button type="submit" class="btn btn-primary-brand btn-ripple w-100 results-cta-submit">
+                    <i class="ri-calendar-check-line"></i> Book My FREE Session
+                  </button>
+                  <div class="form-success" id="ctaFormSuccess">
+                    <i class="ri-checkbox-circle-fill"></i>
+                    <div>
+                      <p class="fs-title">Request received!</p>
+                      <p class="fs-text">One of our advisors will reach out to you shortly to schedule your session.</p>
+                    </div>
+                  </div>
+                </form>
+              </div>
+
+              <div class="results-actions" data-aos="fade-up" data-aos-delay="300">
+                <button type="button" class="btn btn-outline-brand" id="retakeBtnPanel">
+                  <i class="ri-restart-line"></i> Retake Assessment
+                </button>
+                <a href="index.html" class="btn btn-primary-brand btn-ripple">
+                  <i class="ri-home-4-line"></i> Return Home
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER (same markup/classes as index.html)
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <a class="brand footer-brand-logo-chip" href="index.html">
+            <img src="assets/img/logo.png" alt="Study Abroad Advisory logo" class="brand-logo">
+          </a>
+          <p>Straight-talking guidance for students planning to study abroad — matched to real programs, costs and outcomes.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Study Abroad Advisory on LinkedIn"><i class="ri-linkedin-fill"></i></a>
+            <a href="#" aria-label="Study Abroad Advisory on X"><i class="ri-twitter-x-fill"></i></a>
+            <a href="#" aria-label="Study Abroad Advisory on Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="Study Abroad Advisory on YouTube"><i class="ri-youtube-fill"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#solutions">Solutions</a></li>
+            <li><a href="index.html#contact">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+            <li><a href="assessment.html">Take the Assessment</a></li>
+            <li><a href="index.html#">Market Data Guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="index.html#contact">Contact Us</a></li>
+            <li><a href="index.html#faq">Help Center</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="#">Accessibility</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Data Processing</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-newsletter">
+          <h4>Stay in the loop</h4>
+          <p>Monthly market-data digest. No spam.</p>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label for="nl-email" class="visually-hidden">Email address</label>
+            <input type="email" id="nl-email" placeholder="you@example.com" required>
+            <button type="submit" aria-label="Subscribe"><i class="ri-send-plane-fill"></i></button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Study Abroad Advisory. All rights reserved.</p>
+        <p class="footer-tagline">Find work that fits who you are.</p>
+      </div>
+    </div>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="ri-arrow-up-line"></i>
+    </button>
+  </footer>
+
+  <!-- =========================================================
+       COMPLETION MODAL
+  ========================================================== -->
+  <div class="modal fade assessment-modal" id="completeModal" tabindex="-1" aria-labelledby="completeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+
+        <div class="modal-body">
+          <div class="modal-celebrate" aria-hidden="true">🎉</div>
+          <h2 class="modal-title-main" id="completeModalLabel">Assessment Completed</h2>
+          <p class="modal-subtitle">Nice work — here's the quick summary. Full breakdown is one click away.</p>
+
+          <div class="modal-stat-grid">
+            <div class="modal-stat">
+              <p class="ms-value" id="modalScore">0</p>
+              <p class="ms-label">Total Score</p>
+            </div>
+            <div class="modal-stat">
+              <p class="ms-value" id="modalMaxScore">0</p>
+              <p class="ms-label">Max Score</p>
+            </div>
+            <div class="modal-stat">
+              <p class="ms-value" id="modalPercent">0%</p>
+              <p class="ms-label">Percentage</p>
+            </div>
+            <div class="modal-stat">
+              <p class="ms-value" id="modalAnswered">0</p>
+              <p class="ms-label">Answered</p>
+            </div>
+            <div class="modal-stat">
+              <p class="ms-value" id="modalCategories">0/6</p>
+              <p class="ms-label">Categories</p>
+            </div>
+            <div class="modal-stat">
+              <p class="ms-value" id="modalTime">0:00</p>
+              <p class="ms-label">Time Taken</p>
+            </div>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary-brand btn-ripple" id="viewResultsBtn" data-bs-dismiss="modal">
+              <i class="ri-bar-chart-2-line"></i> View Results
+            </button>
+            <button type="button" class="btn btn-outline-brand" id="retakeBtnModal">
+              <i class="ri-restart-line"></i> Retake Assessment
+            </button>
+            <a href="index.html" class="btn btn-ghost-brand">
+              <i class="ri-home-4-line"></i> Return Home
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VENDOR SCRIPTS
+  ========================================================== -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/countup.js@2.8.0/dist/countUp.umd.js"></script>
+
+  <!-- Existing site behavior (sticky header, offcanvas, back-to-top, etc. — unchanged) -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- New assessment engine -->
+  <script src="assets/js/assessment.js"></script>
+</body>
+</html>
